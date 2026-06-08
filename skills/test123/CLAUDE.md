@@ -1,4 +1,4 @@
-# contract-example
+# test123
 
 First use in session: follow `references/init.md` (fetch catalog, decode, apply catalog command).
 

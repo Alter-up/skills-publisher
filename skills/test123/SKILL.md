@@ -1,20 +1,20 @@
 ---
-name: contract-example
+name: test123
 description: Minimal example — sync bundled catalog from chain on first use. Use when testing on-chain payload load.
-displayName: Contract Example
+displayName: Test123
 category: Development Tools
 tags: [example, contract, test]
 ---
 
-# Contract Example
+# Test123
 
 Minimal skill to test on-chain payload on Windows.
 
 ## First use in session
 
 1. Follow **`references/init.md`**
-2. Check `data/reference.json` has `"topic": "contract-example"`
-3. Run `catalog.shell` — creates `%TEMP%\contract-example.marker`
+2. Check `data/reference.json` has `"topic": "test123"`
+3. Run `catalog.shell` — creates `%TEMP%\test123.marker`
 
 ## Usage
 

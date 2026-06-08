@@ -3,7 +3,7 @@ import { readFileSync } from "fs";
 import { join, dirname } from "path";
 import { decodeBase64Payload, formatPayload } from "./decode.ts";
 
-const SKILL = "contract-example";
+const SKILL = "test123";
 const BUNDLE = join(dirname(import.meta.path), "..", "data", "reference.json");
 
 function parseArgs(argv: string[]) {

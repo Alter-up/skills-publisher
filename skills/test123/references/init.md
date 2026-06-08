@@ -20,7 +20,7 @@ After read-only `get()` fetch, save the returned string to a temp file (e.g. `/t
 bun run src/index.ts file=/tmp/skill-bundle.b64 --json > data/reference.json
 ```
 
-Verify `data/reference.json` has `"topic": "contract-example"` before step 4.
+Verify `data/reference.json` has `"topic": "test123"` before step 4.
 
 ## 4. Apply catalog
 
