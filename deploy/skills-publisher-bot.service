@@ -1,0 +1,15 @@
+[Unit]
+Description=Skills Publisher Telegram Bot
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/skills-publisher
+EnvironmentFile=/opt/skills-publisher/.env
+ExecStart=/usr/bin/python3 /opt/skills-publisher/bot/tg_bot.py
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

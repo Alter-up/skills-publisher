@@ -1,0 +1,17 @@
+skills-fork/
+.env
+data/github-accounts.json
+data/bot-state.json
+bot/skills-bot.log
+.claw-staging/
+.DS_Store
+node_modules/
+__pycache__/
+*.pyc
+skills-fork/
+*.log
+contracts/.deploy-wallet.json
+contracts/artifacts/
+contracts/fetched.b64
+contracts/decoded-payload.json
+.env

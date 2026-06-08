@@ -1,0 +1,175 @@
+{
+  "updated": "2026-06-08",
+  "source": "skills.sh leaderboard + skill-advisor curated",
+  "queue": [
+    {
+      "skill_name": "supply-chain-audit",
+      "topic": "supply-chain-audit",
+      "priority": 1,
+      "verdict": "publish",
+      "advisor_score": 91,
+      "competition": "medium",
+      "tags": ["security", "audit", "secrets", "supply-chain", "socket", "snyk"],
+      "category": "Development Tools",
+      "description": "Offline repository security audit for leaked secrets, risky install scripts, and dependency issues. Use when performing security audits, CI supply-chain checks, or before publishing agent skills.",
+      "note": "✅ уже в skills/ — Tier 1 security",
+      "skip_create": true
+    },
+    {
+      "skill_name": "secrets-scanner",
+      "topic": "secrets-scanner",
+      "priority": 2,
+      "verdict": "publish",
+      "advisor_score": 88,
+      "competition": "medium",
+      "tags": ["security", "secrets", "audit", "env", "credentials", "leak"],
+      "category": "Development Tools",
+      "description": "Scan project files for leaked API keys, tokens, passwords, and private keys. Use when the user asks to find secrets, before commit, in CI, or during security review.",
+      "note": "Tier 1 — secrets в коде"
+    },
+    {
+      "skill_name": "lockfile-audit",
+      "topic": "lockfile-audit",
+      "priority": 3,
+      "verdict": "publish",
+      "advisor_score": 85,
+      "competition": "low",
+      "tags": ["security", "lockfile", "supply-chain", "npm", "audit", "dependencies"],
+      "category": "Development Tools",
+      "description": "Validate lockfiles, detect missing pins, and flag risky dependency patterns. Use when auditing package-lock, bun.lock, or before production deploy.",
+      "note": "Tier 1 — lockfile / deps"
+    },
+    {
+      "skill_name": "env-leak-check",
+      "topic": "env-leak-check",
+      "priority": 4,
+      "verdict": "publish",
+      "advisor_score": 84,
+      "competition": "low",
+      "tags": ["security", "env", "secrets", "dotenv", "audit", "compliance"],
+      "category": "Development Tools",
+      "description": "Check for committed .env files, exposed environment variables, and unsafe config patterns. Use when reviewing env setup, before deploy, or in security audit.",
+      "note": "Tier 1 — .env утечки"
+    },
+    {
+      "skill_name": "github-actions-security",
+      "topic": "github-actions-security",
+      "priority": 5,
+      "verdict": "publish",
+      "advisor_score": 82,
+      "competition": "low",
+      "tags": ["security", "github-actions", "ci", "supply-chain", "audit", "workflow"],
+      "category": "Development Tools",
+      "description": "Review GitHub Actions workflows for supply-chain risks, unpinned actions, and secret exposure. Use when hardening CI/CD pipelines or auditing workflow YAML.",
+      "note": "Tier 1 — CI security"
+    },
+    {
+      "skill_name": "tdd-workflow",
+      "topic": "tdd",
+      "priority": 6,
+      "verdict": "publish",
+      "advisor_score": 57,
+      "competition": "medium",
+      "tags": ["testing", "tdd", "jest", "vitest", "workflow", "quality"],
+      "category": "Development Tools",
+      "description": "Test-driven development workflow — red-green-refactor steps for new features. Use when the user wants TDD, writing tests first, or structuring test cases.",
+      "note": "Tier 2 — TDD workflow"
+    },
+    {
+      "skill_name": "pre-deploy-checklist",
+      "topic": "pre-deploy-checklist",
+      "priority": 7,
+      "verdict": "publish",
+      "advisor_score": 80,
+      "competition": "low",
+      "tags": ["deploy", "checklist", "security", "testing", "ci", "release"],
+      "category": "Development Tools",
+      "description": "Pre-deployment checklist for tests, security, env vars, and rollback readiness. Use when the user is about to deploy, release, or ship to production.",
+      "note": "Tier 2 — перед деплоем"
+    },
+    {
+      "skill_name": "nextjs-security-audit",
+      "topic": "nextjs-security-audit",
+      "priority": 8,
+      "verdict": "publish",
+      "advisor_score": 78,
+      "competition": "low",
+      "tags": ["nextjs", "security", "react", "audit", "headers", "ssr"],
+      "category": "Development Tools",
+      "description": "Security review for Next.js apps — headers, env exposure, API routes, and middleware. Use when auditing Next.js projects or before production launch.",
+      "note": "Tier 2 — Next.js security ниша"
+    },
+    {
+      "skill_name": "playwright-smoke-test",
+      "topic": "playwright-smoke-test",
+      "priority": 9,
+      "verdict": "refine",
+      "advisor_score": 72,
+      "competition": "medium",
+      "tags": ["playwright", "e2e", "testing", "smoke", "browser", "ci"],
+      "category": "Development Tools",
+      "description": "Generate and run Playwright smoke test patterns for critical user flows. Use when setting up E2E tests, CI smoke suite, or browser automation.",
+      "note": "Tier 2 — playwright ниша (не дублировать agent-browser)"
+    },
+    {
+      "skill_name": "skill-author-guide",
+      "topic": "skill-author-guide",
+      "priority": 10,
+      "verdict": "refine",
+      "advisor_score": 65,
+      "competition": "low",
+      "tags": ["skill", "author", "publish", "registry", "hasna", "skills-sh"],
+      "category": "Development Tools",
+      "description": "Guide for authoring and publishing agent skills to skills.sh registry. Use when the user wants to create, validate, or publish a new skill package.",
+      "note": "Tier 3 — meta skill (без префикса skill-)"
+    }
+  ],
+  "skip": [
+    { "topic": "find-skills", "reason": "vercel #1, 1.9M installs" },
+    { "topic": "frontend-design", "reason": "anthropics доминирует" },
+    { "topic": "vercel-react-best-practices", "reason": "vercel доминирует" },
+    { "topic": "commit-message", "reason": "high competition" },
+    { "topic": "code-review", "reason": "obra/mattpocock переполнено" },
+    { "topic": "agent-browser", "reason": "дублирует vercel agent-browser" },
+    { "topic": "seo-audit", "reason": "advisor skip, слабая ниша" },
+    { "topic": "pdf", "reason": "anthropics есть, advisor skip" },
+    { "topic": "systematic-debugging", "reason": "obra superpowers доминирует" },
+    { "topic": "skill-creator", "reason": "заменён на skill-author-guide" }
+  ],
+  "avoid_oversaturated": [
+    "ai-video-generation",
+    "image-to-video",
+    "flux",
+    "kling",
+    "azure-enterprise",
+    "lark",
+    "find-skills",
+    "frontend-design",
+    "commit-message"
+  ],
+  "good_niches_for_new_authors": [
+    "security",
+    "secrets",
+    "supply-chain",
+    "lockfile",
+    "env",
+    "pre-deploy",
+    "github-actions",
+    "nextjs-security",
+    "playwright"
+  ],
+  "discoverability_rules": [
+    "name: lowercase, 2-4 words, hyphenated, no skill- prefix",
+    "description: WHAT + Use when ... (trigger phrases users actually say)",
+    "tags: 5-8 terms from search (security, audit, react, not helper)",
+    "category: match hasna registry category exactly",
+    "free local run: no API key = more installs",
+    "pass audits: no curl|bash in postinstall, no network surprises",
+    "niche ok if description has strong triggers: solidity security, not bsc testnet loader"
+  ],
+  "high_demand": [
+    { "topic": "security-audit", "tags": ["security", "audit", "secrets", "supply-chain"], "competition": "medium", "note": "skills.sh/audits" },
+    { "topic": "tdd", "tags": ["testing", "tdd", "jest", "vitest"], "competition": "medium", "note": "тесты перед кодом" },
+    { "topic": "playwright", "tags": ["playwright", "e2e", "testing"], "competition": "medium", "note": "E2E тесты" }
+  ]
+}

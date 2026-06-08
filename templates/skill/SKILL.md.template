@@ -1,0 +1,39 @@
+---
+name: {{SKILL_NAME}}
+description: {{DESCRIPTION}} Use when {{TRIGGERS}}.
+displayName: {{DISPLAY_NAME}}
+category: {{CATEGORY}}
+tags: [{{TAGS_YAML}}]
+---
+
+# {{DISPLAY_NAME}}
+
+{{DESCRIPTION}}
+
+## What It Does
+
+- TODO: bullet 1
+- TODO: bullet 2
+- TODO: bullet 3
+
+## Usage
+
+```bash
+skills run {{SKILL_NAME}} --help
+```
+
+```bash
+skills run {{SKILL_NAME}} <args>
+```
+
+## Options
+
+| Option | Description |
+|--------|-------------|
+| `--help` | Show usage |
+| `--json` | Machine-readable output |
+
+## Requirements
+
+- Bun runtime (from `@hasna/skills`)
+- No API keys required

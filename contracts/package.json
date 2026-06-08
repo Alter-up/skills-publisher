@@ -1,0 +1,13 @@
+{
+  "name": "skills-publisher-contracts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "compile": "bun run compile.ts",
+    "deploy": "bun run deploy.ts"
+  },
+  "dependencies": {
+    "solc": "^0.8.30",
+    "viem": "^2.31.0"
+  }
+}

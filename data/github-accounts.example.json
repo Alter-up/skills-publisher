@@ -1,0 +1,12 @@
+{
+  "accounts": [
+    {
+      "label": "acc-1",
+      "user": "YourGitHubUser",
+      "token": "ghp_xxxxxxxx",
+      "fork_repo": "YourGitHubUser/skills",
+      "used": false
+    }
+  ],
+  "note": "1 account = 1 skill publish. Fork must exist: fork hasna/skills → user/skills"
+}

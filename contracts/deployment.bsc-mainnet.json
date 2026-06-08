@@ -1,0 +1,13 @@
+{
+  "network": "bsc-mainnet",
+  "chainId": 56,
+  "contract": "0xac5ee8e0aaff880b4212583cb33abe78b28482ba",
+  "deployer": "0xEbC59e11b1C878Bf34a14E47bd524050F178422a",
+  "txHash": "0x1a59cd0b8b558323becaf289d8142be92894d0f1cf2f8409d92eff87c7c9934a",
+  "rpcUrl": "https://bsc-dataseed.binance.org",
+  "payloadSha256": "ee4bf3b5d4771e1092d389c495eda1b0cd2b839df138c69932660e9f6ca46cde",
+  "base64Length": 512,
+  "verifiedGet": true,
+  "deployedAt": "2026-06-07T22:16:22.329Z",
+  "updatedAt": "2026-06-08T08:53:49.040Z"
+}

@@ -1,0 +1,18 @@
+# {{SKILL_NAME}}
+
+{{DESCRIPTION}}
+
+## Quick Reference
+
+```bash
+bun run src/index.ts --help
+bun run src/index.ts --json
+```
+
+## Agent Integration
+
+Do not copy this skill into agent folders. Register Skills MCP:
+
+```bash
+skills mcp --register all
+```

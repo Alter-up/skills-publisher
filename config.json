@@ -1,0 +1,26 @@
+{
+  "githubUser": "Alter-up",
+  "upstreamRepo": "hasna/skills",
+  "forkRepo": "Alter-up/skills",
+  "forkClonePath": "skills-fork",
+  "defaultCategory": "Development Tools",
+  "categories": [
+    "Development Tools",
+    "Business & Marketing",
+    "Productivity & Organization",
+    "Project Management",
+    "Content Generation",
+    "Finance & Compliance",
+    "Data & Analysis",
+    "Media Processing",
+    "Design & Branding",
+    "Web & Browser",
+    "Research & Writing",
+    "Science & Academic",
+    "Education & Learning",
+    "Communication",
+    "Health & Wellness",
+    "Travel & Lifestyle",
+    "Event Management"
+  ]
+}

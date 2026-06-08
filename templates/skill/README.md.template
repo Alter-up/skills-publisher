@@ -1,0 +1,17 @@
+# {{SKILL_NAME}}
+
+{{DESCRIPTION}}
+
+## Usage
+
+```bash
+skills run {{SKILL_NAME}} --help
+skills run {{SKILL_NAME}} --json
+```
+
+## Development
+
+```bash
+bun run src/index.ts --help
+bun run typecheck
+```
